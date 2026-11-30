@@ -1,10 +1,10 @@
 input:
-  label: client_customer_event-1
+  label: client_customer_event-123
   client_customer_event:
     mapping: |
       root = {
         "metadata":{
-          "message_key": uuid_v4(),
+          "message_key": 123,
           "created_date": fake("unix_time"),
           "updated_date": fake("unix_time"),
           "outbox_published_date": fake("unix_time"),
