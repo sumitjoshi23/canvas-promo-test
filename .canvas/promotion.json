@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "194c7ca701f847f7a0d7db7ac877bc36",
+  "source_resource_group": "localsit",
+  "source_branch": "localsit-test1-workspace-files",
+  "target_resource_group": "localuat",
+  "target_branch": "localuat-test1-workspace-files",
+  "base_sha": "d090641dfc89a6fb85a1fd5e6ddde2471caa385e",
+  "created_by": "canvas-admin",
+  "created_at": 1796060657415,
+  "items": [
+    {
+      "path": "hvbj.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "5c8a659e3b3aefd3737825ed888a46c596a7ced0d08f06ffe28be9d8997e867c",
+      "change_type": "modified",
+      "lines_added": 1,
+      "lines_removed": 1
+    }
+  ]
+}
