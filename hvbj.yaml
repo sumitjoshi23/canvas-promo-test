@@ -1,5 +1,5 @@
 input:
-  label: promo_demo_in
+  label: promo_demo_in_123
   generate:
     interval: 1s
     mapping: |
