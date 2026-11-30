@@ -1,0 +1,18 @@
+input:
+  label: promo_demo_in
+  generate:
+    interval: 1s
+    mapping: |
+      root.message = "Hello from SIT"
+      root.timestamp = now()
+
+pipeline:
+  processors:
+    - label: promo_demo_map
+      mapping: |
+        root = this
+        root.source = "localsit"
+
+output:
+  label: promo_demo_out
+  stdout: {}
