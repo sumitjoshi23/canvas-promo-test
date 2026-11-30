@@ -1,0 +1,7 @@
+input:
+  label: promo_demo_in_2
+  generate:
+    interval: 1s
+    mapping: |
+      root.message = "Hello from SIT 2"
+      root.timestamp = now()
