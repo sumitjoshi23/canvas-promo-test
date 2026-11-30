@@ -1,9 +1,9 @@
 input:
-  label: promo_demo_in
+  label: promo_demo_in_123
   generate:
     interval: 1s
     mapping: |
-      root.message = "Hello from SIT"
+      root.message = "Hello from SIT test"
       root.timestamp = now()
 
 pipeline:
