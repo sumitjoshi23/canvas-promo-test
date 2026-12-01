@@ -1,7 +1,11 @@
 input:
-  label: promo_demo_in_2new
+  label: promo_demo_in
   generate:
     interval: 1s
     mapping: |
-      root.message = "Hello from SIT 2 new"
+      root.message = "Hello from SIT Ne"
       root.timestamp = now()
+
+output:
+  label: promo_demo_out
+  drop: {}
