@@ -3,7 +3,7 @@ input:
   generate:
     interval: 1s
     mapping: |
-      root.message = "Hello from UAT"
+      root.message = "Hello from UAT updated"
       root.timestamp = now()
 
 
