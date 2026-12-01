@@ -1,7 +1,21 @@
 input:
-  label: promo_demo_in
+  label: backlog_in
   generate:
-    interval: 1s
+    interval: 131ms
     mapping: |
-      root.message = "Hello from SIT Ne"
+      root.message = "backlog demo"
       root.timestamp = now()
+
+buffer:
+  memory: {}
+
+pipeline:
+  threads: 1
+  processors:
+    - label: slow_process
+      sleep:
+        duration: 800ms
+
+output:
+  label: backlog_out
+  drop: {}
