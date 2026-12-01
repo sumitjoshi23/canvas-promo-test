@@ -3,7 +3,7 @@ input:
   generate:
     interval: 1s
     mapping: |
-      root.message = "Hello from SIT test"
+      root.message = "Hello from SIT test_new"
       root.timestamp = now()
 
 pipeline:
