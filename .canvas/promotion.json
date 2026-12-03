@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "e9b2c23f570b4c7d8723fbf0c13aaed6",
+  "source_resource_group": "localsit",
+  "source_branch": "localsit-test1-workspace-files",
+  "target_resource_group": "localuat",
+  "target_branch": "localuat-test1-workspace-files",
+  "base_sha": "cae83fc1a7b86ef295d257710470e58dfdcae937",
+  "created_by": "canvas-admin",
+  "created_at": 1796280294313,
+  "items": [
+    {
+      "path": "charttest.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "94f0bc3f7573f6916ea404ec97a07e9a413042d4f54c1c7c2b555a68b70a1e87",
+      "change_type": "new",
+      "lines_added": 21,
+      "lines_removed": 0
+    }
+  ]
+}
