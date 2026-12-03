@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "d56b5f0fc480417690629203cb9d3e6b",
+  "source_resource_group": "localsit",
+  "source_branch": "localsit-test1-workspace-files",
+  "target_resource_group": "localuat",
+  "target_branch": "localuat-test1-workspace-files",
+  "base_sha": "cae83fc1a7b86ef295d257710470e58dfdcae937",
+  "created_by": "canvas-admin",
+  "created_at": 1796299325932,
+  "items": [
+    {
+      "path": "1up.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "c281bb2f147f7b6c19c1808886685a01b366e9f9fbde34be18dd62d62618ab9b",
+      "change_type": "new",
+      "lines_added": 52,
+      "lines_removed": 0
+    }
+  ]
+}
