@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "2e0fe61a454d4cefb1fc0ee67dc4ddb5",
+  "source_resource_group": "localsit",
+  "source_branch": "localsit-test1-workspace-files",
+  "target_resource_group": "localuat",
+  "target_branch": "localuat-test1-workspace-files",
+  "base_sha": "153a58984bdd02014e2d36c3ba17e957fdb7a173",
+  "created_by": "canvas-admin",
+  "created_at": 1796758190873,
+  "items": [
+    {
+      "path": "2.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "46cba90711243194e447050c184ba545eb2c226dd933c250d1c9d4997acfae7c",
+      "change_type": "modified",
+      "lines_added": 17,
+      "lines_removed": 3
+    },
+    {
+      "path": "charttest.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "94f0bc3f7573f6916ea404ec97a07e9a413042d4f54c1c7c2b555a68b70a1e87",
+      "change_type": "new",
+      "lines_added": 21,
+      "lines_removed": 0
+    },
+    {
+      "path": "Test2.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "64b9b285c65a621886cc945cb1891955bcd5a6c7e9897e7c1c09afabaf3a57a2",
+      "change_type": "new",
+      "lines_added": 52,
+      "lines_removed": 0
+    },
+    {
+      "path": "hvbj.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "ca69e3e60fbbb6d9e77b6fa86277e1ec53e62b1144671d73ef3f7b1a8c1ad405",
+      "change_type": "modified",
+      "lines_added": 2,
+      "lines_removed": 2
+    },
+    {
+      "path": "3.yaml",
+      "kind": "pipeline",
+      "source_state": "published",
+      "content_hash": "64b9b285c65a621886cc945cb1891955bcd5a6c7e9897e7c1c09afabaf3a57a2",
+      "change_type": "new",
+      "lines_added": 52,
+      "lines_removed": 0
+    }
+  ]
+}
